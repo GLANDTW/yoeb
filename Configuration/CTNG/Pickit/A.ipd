@@ -16,6 +16,7 @@
 [Type] == "Betrayal Thread" # [StashItem] == "true" //
 [Type] == "Primordial Exalted Orb" # [StashItem] == "true" //
 [Type] == "Originator's Exalted Orb" # [StashItem] == "true" //
+[Type] == "Stacked Deck" # [StashItem] == "true" //
 
 [Type] == "Cord Belt" # [StashItem] == "true" //
 [Type] == "Focused Amulet" # [StashItem] == "true" //
